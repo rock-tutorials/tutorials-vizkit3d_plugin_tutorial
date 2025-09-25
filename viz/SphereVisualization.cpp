@@ -3,6 +3,7 @@
 
 using namespace vizkit3d;
 
+
 struct SphereVisualization::Data {
     // Copy of the value given to updateDataIntern.
     //
@@ -62,5 +63,7 @@ double SphereVisualization::getTransparency()
     return transparency;
 }
 
-//Macro that makes this plugin loadable in ruby, this is optional.
-VizkitQtPlugin(SphereVisualization)
+namespace vizkit3d
+{
+VizkitQtPluginImpl(SphereVisualization)
+}
